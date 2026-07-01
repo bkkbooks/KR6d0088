@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0088/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法華經授手科
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X32/X32n0622.xml
+    old_id: X32n0622
+hash: sha256:a035f4956edd4c738d1b13bec403f33095b40787a17af51c0a35bf5ed93d27e0

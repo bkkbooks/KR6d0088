@@ -1,0 +1,322 @@
+canonical_identifier: bkk:krp/KR6d0088/v1
+canonical_location: https://kanripo.org/bkk/KR6d0088/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 法華經授手科
+  identifiers:
+    alt_id:
+    - X32n0622
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X32/X32n0622.xml
+    old_id: X32n0622
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0088_000.yaml, hash: 'sha256:a035f4956edd4c738d1b13bec403f33095b40787a17af51c0a35bf5ed93d27e0'}
+  - {seq: 1, filename: KR6d0088_001.yaml, hash: 'sha256:e627f01ac1aebd7ddb34e10953c31925c2071b2083f92bfaf733900823cf6501'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0088_001.markers.yaml, hash: 'sha256:30c2664e6654ddf2a064820a7e867a1104226dc3b4cb63661c3bfd1c587a8174'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 9369
+  label: 法華授手科
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 序品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-2
+    span:
+    - body
+    - 793
+    - 793
+  label: 方便品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-3
+    span:
+    - body
+    - 1987
+    - 1987
+  label: 譬喻品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-4
+    span:
+    - body
+    - 3152
+    - 3152
+  label: 信解品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-5
+    span:
+    - body
+    - 3498
+    - 3498
+  label: 藥草喻品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-6
+    span:
+    - body
+    - 3796
+    - 3796
+  label: 授記品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-7
+    span:
+    - body
+    - 4049
+    - 4049
+  label: 化城喻品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-8
+    span:
+    - body
+    - 4788
+    - 4788
+  label: 五百弟子品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-9
+    span:
+    - body
+    - 5130
+    - 5130
+  label: 授學無學人記品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-10
+    span:
+    - body
+    - 5237
+    - 5237
+  label: 法師品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-11
+    span:
+    - body
+    - 5479
+    - 5479
+  label: 見寶塔品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-12
+    span:
+    - body
+    - 5686
+    - 5686
+  label: 達多品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-13
+    span:
+    - body
+    - 5925
+    - 5925
+  label: 持品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-14
+    span:
+    - body
+    - 6042
+    - 6042
+  label: 安樂行品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-15
+    span:
+    - body
+    - 6470
+    - 6470
+  label: 從地湧出品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-16
+    span:
+    - body
+    - 6769
+    - 6769
+  label: 壽量品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-17
+    span:
+    - body
+    - 7132
+    - 7132
+  label: 分別功德品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-18
+    span:
+    - body
+    - 7426
+    - 7426
+  label: 隨喜功德品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-19
+    span:
+    - body
+    - 7552
+    - 7552
+  label: 法師功德品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-20
+    span:
+    - body
+    - 7605
+    - 7605
+  label: 常不輕品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-21
+    span:
+    - body
+    - 7725
+    - 7725
+  label: 神力品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-22
+    span:
+    - body
+    - 7952
+    - 7952
+  label: 囑累品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-23
+    span:
+    - body
+    - 7991
+    - 7991
+  label: 藥王本事品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-24
+    span:
+    - body
+    - 8264
+    - 8264
+  label: 妙音品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-25
+    span:
+    - body
+    - 8453
+    - 8453
+  label: 普門品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-26
+    span:
+    - body
+    - 8916
+    - 8916
+  label: 陀羅尼品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-27
+    span:
+    - body
+    - 9032
+    - 9032
+  label: 妙莊嚴王品科
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0088_X_001-mulu-28
+    span:
+    - body
+    - 9189
+    - 9189
+  label: 普賢勸發品科
+  type: mulu
+  level: 1
+hash: sha256:1701b060b1f89e3605792e545c98762ffaeee0fe6fb0e5b95b5e38936876031a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

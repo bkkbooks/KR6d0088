@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6d0088_000.yaml, hash: 'sha256:a035f4956edd4c738d1b13bec403f33095b40787a17af51c0a35bf5ed93d27e0'}
-  - {seq: 1, filename: KR6d0088_001.yaml, hash: 'sha256:e627f01ac1aebd7ddb34e10953c31925c2071b2083f92bfaf733900823cf6501'}
+  - {seq: 1, filename: KR6d0088_001.yaml, hash: 'sha256:e63e9c5c230fb631450e2b2d159164ffed560e6bd20d232f094885e5add4cd22'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6d0088_001.markers.yaml, hash: 'sha256:30c2664e6654ddf2a064820a7e867a1104226dc3b4cb63661c3bfd1c587a8174'}
+  - {seq: 0, role: markers, filename: assets/KR6d0088_000.markers.yaml, hash: 'sha256:66d673761b6978438c14bb409f718f91c65a196d571c441477d878460c2d008a'}
+  - {seq: 1, role: markers, filename: assets/KR6d0088_001.markers.yaml, hash: 'sha256:bb5faaa31e729a94ff5a399ab9d820d22b025edcd8e03e449473942e02689c45'}
 table_of_contents:
 - ref:
     seq: 1
@@ -316,7 +317,4 @@ table_of_contents:
   label: 普賢勸發品科
   type: mulu
   level: 1
-hash: sha256:1701b060b1f89e3605792e545c98762ffaeee0fe6fb0e5b95b5e38936876031a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:010d47a2c61b4f6f1f024ade1d912529f533aeeb9a77d02aa84e0b02f8f3d8f4
